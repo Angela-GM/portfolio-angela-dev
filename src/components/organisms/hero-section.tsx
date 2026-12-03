@@ -49,7 +49,7 @@ export const HeroSection: React.FC = () => {
             <h1 className="text-4xl mt-12 sm:text-5xl lg:text-6xl lg:mt-0 font-bold mb-6">
               <span className="block text-gray-900 dark:text-white mb-2">
                 Hola, soy
-              </span>
+              </span>{" "}
               <span className="block bg-gradient-to-r from-purple-600 via-violet-600 to-purple-500 bg-clip-text text-transparent pb-2">
                 Angela Garcia
               </span>

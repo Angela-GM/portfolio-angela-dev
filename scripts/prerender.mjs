@@ -38,7 +38,8 @@ const PERSON = {
   github: "https://github.com/Angela-GM",
 };
 
-const today = new Date().toISOString().slice(0, 10);
+const now = new Date().toISOString();
+const today = now.slice(0, 10);
 const esc = (s) =>
   String(s).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 const dailySkills = skillCategories.flatMap((c) => c.skills["Uso diario"] ?? []);
@@ -64,7 +65,7 @@ const homeJsonLd = {
       name: `${PERSON.name} · ${PERSON.jobTitle}`,
       description: homeDescription,
       inLanguage: "es",
-      dateModified: today,
+      dateModified: now,
       isPartOf: { "@id": `${SITE}/#website` },
       mainEntity: { "@id": personId },
     },
